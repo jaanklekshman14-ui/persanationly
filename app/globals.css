@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f5ef;
+  color: #111827;
+}
+
+.dark body {
+  background: #111827;
+  color: #f7f5ef;
+}
+
+::selection {
+  background: #f4b740;
+  color: #111827;
+}
+
+.surface {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(17, 24, 39, 0.1);
+  backdrop-filter: blur(18px);
+}
+
+.dark .surface {
+  background: rgba(23, 31, 48, 0.72);
+  border-color: rgba(247, 245, 239, 0.12);
+}
+
+.focus-ring {
+  outline: 3px solid rgba(18, 179, 168, 0.3);
+  outline-offset: 2px;
+}
